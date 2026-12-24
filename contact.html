@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — WoodTurnova 3D</title>
+  <meta name="description" content="Contact NexumByte support for WoodTurnova 3D at rewardplusofficial@gmail.com.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <svg viewBox="0 0 108 108" aria-hidden="true">
+          <rect width="108" height="108" rx="22" fill="#16433d"/>
+          <circle cx="54" cy="54" r="40" fill="none" stroke="rgba(255,210,82,.3)" stroke-width="2"/>
+          <path d="M21,45 H29 C31,45 32,33 36,33 H72 C76,33 77,45 79,45 H87 V55 H79 C77,55 76,67 72,67 H36 C32,67 31,55 29,55 H21 Z" fill="#e5a24b"/>
+          <rect x="50" y="61" width="8" height="14" fill="#dbe7ec"/>
+          <path d="M49,78 H59 L61,91 C61,94 58,96 54,96 C50,96 47,94 47,91 Z" fill="#e85d1a"/>
+        </svg>
+        <span>WoodTurnova <em>3D</em></span>
+      </a>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="https://play.google.com/store/apps/details?id=com.nexumbyte.woodturnova" target="_blank" rel="noopener" class="btn-nav">Get on Google Play</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-hero">
+      <h1>Contact Us</h1>
+      <p>Have feedback, a bug report, or a privacy question? We'd love to hear from you.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="card reveal">
+        <div class="card-icon">✉️</div>
+        <h3>Email Support</h3>
+        <p>Reach the <strong>NexumByte</strong> team directly. We usually respond within 24–48 hours.</p>
+        <div class="email-box">
+          <code>rewardplusofficial@gmail.com</code>
+          <button type="button" class="copy-btn" id="copy-email">Copy</button>
+        </div>
+        <a class="btn btn-primary" style="width:100%" href="mailto:rewardplusofficial@gmail.com?subject=WoodTurnova%203D%20Support">Send Email</a>
+
+        <div style="margin-top:22px;padding-top:18px;border-top:1px solid var(--border);font-size:13.5px;color:var(--muted)">
+          <p style="margin:0 0 6px"><strong style="color:var(--text)">Developer:</strong> NexumByte</p>
+          <p style="margin:0 0 6px"><strong style="color:var(--text)">Game:</strong> WoodTurnova 3D</p>
+          <p style="margin:0"><strong style="color:var(--text)">Package:</strong> <code>com.nexumbyte.woodturnova</code></p>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <h3>Send a Quick Message</h3>
+        <p style="margin-bottom:16px">Fill out the form below and your email app will open pre-addressed to our support inbox.</p>
+        <form id="contact-form">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input id="name" type="text" placeholder="Alex" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input id="email" type="email" placeholder="you@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="topic">Topic</label>
+            <select id="topic">
+              <option value="General Support">General Support</option>
+              <option value="Bug Report">Bug Report</option>
+              <option value="Feature / Shape Idea">Feature / Shape Idea</option>
+              <option value="Privacy / Ads">Privacy / Ads</option>
+              <option value="Business Inquiry">Business Inquiry</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Tell us how we can help…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%">Compose Email</button>
+          <div class="form-status" id="form-status" role="status"></div>
+        </form>
+      </div>
+    </div>
+
+    <div class="faq reveal">
+      <div class="section-head" style="margin-bottom:22px">
+        <small>FAQ</small>
+        <h2>Common Questions</h2>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">Where is my game progress saved? <span class="faq-plus">+</span></button>
+        <div class="faq-a">All coins, tickets, unlocked cutters, paints, streaks, and high scores are saved locally on your device. Uninstalling the app or clearing app storage will reset your local progress.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">How do I report a bug or suggest a new shape? <span class="faq-plus">+</span></button>
+        <div class="faq-a">Email us at <a href="mailto:rewardplusofficial@gmail.com" style="color:var(--mint)">rewardplusofficial@gmail.com</a> with your phone model, Android version, and a short description of what happened or what shape you'd love to carve next!</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">Why didn't a rewarded ad load? <span class="faq-plus">+</span></button>
+        <div class="faq-a">Rewarded video ads require an active internet connection and regional ad availability. Please check your connection and try again after a moment.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">How do I reset my Advertising ID or manage privacy? <span class="faq-plus">+</span></button>
+        <div class="faq-a">Open your Android device's <em>Settings → Google → Ads</em> to reset or delete your Advertising ID at any time. For full details, visit our <a href="privacy.html" style="color:var(--mint)">Privacy Policy</a>.</div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© <span id="year">2026</span> <strong>NexumByte</strong> · WoodTurnova 3D</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="contact.html">Contact</a>
+        <a href="mailto:rewardplusofficial@gmail.com">rewardplusofficial@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
